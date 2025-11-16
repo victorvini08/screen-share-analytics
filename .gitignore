@@ -1,0 +1,62 @@
+# Python
+venv/
+chat_app_with_screenshare/
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Backend specific
+backend/.env
+backend/*.sqlite3
+backend/*.db
+backend/.DS_Store
+backend/latest_frame.jpg
+backend/reconstructed_table.csv
+
+# Legacy frontend files (removed - now using Next.js)
+templates/
+static/app.js
+static/styles.css
+
+# Generated images/videos
+static/*.png
+static/*.jpg
+static/*.jpeg
+static/*.gif
+*.mp4
+*.avi
+latest_frame.jpg
+
+# Node.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+demo_video_Aryan.mp4
+UI_*.png
